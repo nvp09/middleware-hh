@@ -1,17 +1,19 @@
 {
-  "name": "server",
+  "name": "assignment-api-server",
   "version": "1.0.0",
-  "description": "",
+  "description": "Assignment CRUD API with validation",
+  "type": "module",
   "main": "app.mjs",
   "scripts": {
-    "start": "nodemon app.mjs",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "nodemon app.mjs"
   },
-  "keywords": [],
+  "keywords": ["express", "api", "assignment", "validation"],
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.19.2",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
     "nodemon": "^3.1.0"
   }
 }
